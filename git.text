@@ -1,0 +1,12 @@
+echo "# learn-Numpy-and-Pandas-Dask-and-Polars-also-" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/Ayushchoudhary16/learn-Numpy-and-Pandas-Dask-and-Polars-also-.git
+git push -u origin main
+
+
+git remote add origin https://github.com/Ayushchoudhary16/learn-Numpy-and-Pandas-Dask-and-Polars-also-.git
+git branch -M main
+git push -u origin main
